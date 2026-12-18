@@ -1,9 +1,10 @@
-def main():
-    x = int(input("what's x? "))
-    print("x squared is", square(x))
+number = int(input())
 
-def square(n):
-    return n * n
-
-
-main()
+if number < 0:
+    print("Negative")
+    
+elif number > 0:
+    print("Positive")
+    
+else:
+    print("Zero")

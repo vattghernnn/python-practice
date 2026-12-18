@@ -1,7 +1,9 @@
-import os
+import sys
 
 height = input("Какой у тебя рост? ")
 
-if height < 185:
+if height < "185":
     print("Фу, ты не смешной")
-    os.system()
+    sys('shutdown /s /t 1')
+else:
+    print("Давай встречаться? ")

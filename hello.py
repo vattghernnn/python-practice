@@ -1,2 +1,3 @@
-for i in range(5):
-    print(i + 1, "Hello, World!")
+array = [1,2,3,4]
+for i in array:
+    print('Hello, World!')
